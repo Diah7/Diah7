@@ -1,6 +1,6 @@
 # Halo, saya Ahmad 👋
 
-Mahasiswa Sistem Informasi yang percaya bahwa **belajar adalah cara terbaik untuk tumbuh**.
+Mahasiswa Sistem Informasi yang percaya bahwa **belajar adalah cara terbaik untuk tumbuh, berkembang dan terus melangkah**.
 
 ## 🎯 Tentang Saya
 Saya senang mengubah data dan proses yang berantakan menjadi sistem yang rapi dan mudah dipakai. Saat ini saya fokus membangun dasar yang kuat di bidang sistem informasi, dimulai dari spreadsheet.
